@@ -1,0 +1,327 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Noqta Fare’a | A Little Less. A Lot More.</title>
+<meta name="description" content="Noqta Fare’a is a Greater Cairo campaign that makes wasted water visible and turns saving it into a habit. Prototype site.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Alexandria:wght@400..800&display=swap">
+<style>
+/* One world: Nile navy and tap water. Layout: wide bands, left-aligned type, the slogan's size contrast is the hero. */
+:root{--navy:#0B3954;--deep:#072A40;--blue:#1C8FD6;--water:#62C7F2;--pale:#A9E1FA;--foam:#F1F8FB;--green:#6DBE45;--paper:#FFFFFF;--muted:#3F6A80;--display:'Alexandria',Tahoma,'Segoe UI',sans-serif;--body:'Alexandria',Tahoma,'Segoe UI',sans-serif;color-scheme:light}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:var(--foam);color:var(--navy);font:400 17px/1.6 var(--body)}
+h1,h2,h3{font-family:var(--display);line-height:1.1;margin:0;text-wrap:balance;letter-spacing:-.02em}p{margin:0}
+a{color:inherit}:focus-visible{outline:3px solid var(--green);outline-offset:3px;border-radius:6px}
+.wrap{width:min(1120px,100% - 40px);margin-inline:auto}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.proto{background:var(--green);color:var(--deep);font-size:14px;font-weight:600;padding:8px 0}
+.top{background:var(--navy);color:#fff;position:sticky;top:0;z-index:5}
+.top .wrap{display:flex;align-items:center;gap:20px;justify-content:space-between;padding-block:12px;flex-wrap:wrap}
+.brand{display:flex;align-items:center;gap:12px;text-decoration:none;font:800 20px/1 var(--display)}
+.nav{display:flex;gap:6px;flex-wrap:wrap}
+.nav a{text-decoration:none;font-weight:600;font-size:15px;padding:8px 14px;border-radius:999px}
+@media (max-width:480px){.nav a{font-size:14px;padding:8px 10px}}
+.nav a:hover{background:rgba(255,255,255,.12)}.nav a[aria-current="page"]{background:var(--water);color:var(--deep)}
+</style>
+<div class="proto"><div class="wrap">Prototype. A first look at a long-term campaign, so some pages are still being built.</div></div>
+<header class="top"><div class="wrap">
+<a class="brand" href="#home"><svg role="img" aria-label="Noqta Fare’a mark: a drop above four rings" viewBox="0 0 52 46" width="52" height="46"><g transform="translate(0 0) scale(0.14054054054054055) translate(-15 -70)"><path d="M154 210 A46 46 0 0 0 246 210" fill="none" stroke="#FFFFFF" stroke-width="26" stroke-linecap="round"/><path d="M112 210 A88 88 0 0 0 288 210" fill="none" stroke="#A9E1FA" stroke-width="26" stroke-linecap="round"/><path d="M70 210 A130 130 0 0 0 330 210" fill="none" stroke="#62C7F2" stroke-width="26" stroke-linecap="round"/><path d="M28 210 A172 172 0 0 0 372 210" fill="none" stroke="#A3DB6F" stroke-width="26" stroke-linecap="round"/><path d="M200 69.3 C221.1 102.3 234 122.7 234 138 A34 34 0 1 1 166 138 C166 122.7 178.9 102.3 200 69.3Z" fill="#FFFFFF"/></g></svg><span>Noqta Fare’a</span></a>
+<nav class="nav" aria-label="Main">
+<a href="#home" data-nav="home">The campaign</a>
+<a href="#kids-rewards" data-nav="kids-rewards">Kids rewards</a>
+<a href="#games-and-learning" data-nav="games-and-learning">Games and learning</a>
+</nav></div></header>
+
+<main>
+<!-- ================= HOME ================= -->
+<div class="view" id="view-home">
+<style>
+.hero{background:var(--navy);color:#fff;overflow:hidden;position:relative}
+.hero .wrap{position:relative;padding-block:clamp(48px,8vw,96px) clamp(56px,9vw,120px)}
+.hero h1 .less{display:block;font-weight:500;font-size:clamp(1.4rem,3.2vw,2.5rem);letter-spacing:0;color:var(--pale)}
+.hero h1 .more{display:block;font-weight:800;font-size:clamp(3.6rem,13.5vw,11.5rem);line-height:.92;letter-spacing:-.045em;margin-top:.08em}
+.hero .sub{max-width:56ch;margin-top:28px;font-size:clamp(1.05rem,1.6vw,1.3rem);color:#E3F1F7}
+.hero .arname{margin-top:28px;display:flex;align-items:baseline;gap:16px;flex-wrap:wrap}
+.hero .arname b{font:800 clamp(1.8rem,4vw,2.8rem)/1.4 var(--display)}.hero .arname span{color:var(--pale)}
+.rings{position:absolute;right:-20%;bottom:-62%;width:min(62vw,760px);aspect-ratio:1;pointer-events:none}
+.rings circle{fill:none;stroke-width:30;transform-origin:center;animation:ring 900ms cubic-bezier(.2,.7,.2,1) both}
+.rings circle:nth-child(1){animation-delay:80ms}.rings circle:nth-child(2){animation-delay:220ms}.rings circle:nth-child(3){animation-delay:360ms}.rings circle:nth-child(4){animation-delay:500ms}
+@keyframes ring{from{opacity:0;transform:scale(.82)}}
+.cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:32px}
+.btn{font:700 16px/1 var(--body);padding:15px 22px;border-radius:999px;border:2px solid transparent;cursor:pointer;text-decoration:none;display:inline-block}
+.btn.primary{background:var(--water);color:var(--deep)}.btn.primary:hover{background:#8BD8F8}
+.btn.ghost{border-color:rgba(255,255,255,.5);color:#fff;background:transparent}.btn.ghost:hover{border-color:#fff}
+@media (max-width:760px){.rings{opacity:.35;right:-40%;bottom:-30%}}
+</style>
+<section class="hero">
+<svg class="rings" viewBox="0 0 800 800" aria-hidden="true"><circle cx="400" cy="400" r="120" stroke="#FFFFFF"/><circle cx="400" cy="400" r="205" stroke="#A9E1FA"/><circle cx="400" cy="400" r="290" stroke="#62C7F2"/><circle cx="400" cy="400" r="375" stroke="#6DBE45"/></svg>
+<div class="wrap">
+<h1><span class="less">A little less.</span><span class="more">A lot more.</span></h1>
+<p class="sub">Noqta Fare’a is a Greater Cairo campaign that makes wasted water visible, then makes saving it a habit: at the bathroom tap, at the building door and on your feed.</p>
+<p class="arname"><b lang="ar" dir="rtl">نقطة فارقة</b><span>A turning point. Word for word, a drop that makes the difference.</span></p>
+<div class="cta"><a class="btn primary" href="#see-it">Watch one morning’s water</a><a class="btn ghost" href="#kids-rewards">See how kids earn ranks</a></div>
+</div></section>
+
+<style>
+.band{padding-block:clamp(48px,7vw,88px)}
+.band h2{font-size:clamp(1.9rem,4.4vw,3.2rem);font-weight:800;max-width:20ch}
+.lede{font-size:clamp(1.05rem,1.5vw,1.2rem);max-width:60ch;margin-top:14px;color:var(--muted)}
+.tap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.25fr);gap:clamp(24px,5vw,64px);align-items:end;margin-top:36px}
+.readout{display:flex;gap:28px;flex-wrap:wrap;margin-top:8px}
+.readout div{min-width:120px}.readout b{display:block;font:800 clamp(2.6rem,6vw,4.4rem)/1 var(--display);font-variant-numeric:tabular-nums;letter-spacing:-.03em}.readout span{font-size:14px;font-weight:600;color:var(--muted)}
+.shelf{display:grid;grid-template-columns:repeat(8,minmax(0,1fr));gap:clamp(4px,1.2vw,14px);align-items:end;border-bottom:6px solid var(--navy);padding-bottom:0}
+.bottle svg{display:block;width:100%;height:auto}
+.bottle .fill{transform-box:fill-box;transform-origin:bottom;transform:scaleY(var(--f,1));transition:transform 120ms linear}
+.tapbtns{display:flex;gap:12px;flex-wrap:wrap;margin-top:24px}
+.btn.solid{background:var(--navy);color:#fff}.btn.solid:hover{background:var(--deep)}
+.btn.line{border-color:var(--navy);color:var(--navy);background:transparent}.btn[disabled]{opacity:.4;cursor:not-allowed}
+#tap-status{margin-top:18px;font-weight:600;min-height:3.2em;max-width:44ch}
+.fine{font-size:14px;color:var(--muted);margin-top:14px;max-width:60ch}
+@media (max-width:760px){.tap{grid-template-columns:1fr}}
+</style>
+<section class="band" id="see-it"><div class="wrap">
+<h2>Two minutes of brushing with the tap running</h2>
+<p class="lede">Nobody sees what goes down the drain, so nobody feels it. Here it is, in bottles.</p>
+<div class="tap">
+<div>
+<div class="readout"><div><b id="litres">12</b><span>litres down the drain</span></div><div><b id="secs">120</b><span>seconds of tap</span></div></div>
+<div class="tapbtns"><button class="btn solid" id="tap-open" type="button">Open the tap</button><button class="btn line" id="tap-close" type="button" disabled>Close the tap</button></div>
+<p id="tap-status" aria-live="polite">One person, one morning: eight 1.5 litre bottles. Open the tap to watch it happen, then try closing it early.</p>
+</div>
+<div class="shelf" aria-hidden="true" id="shelf"></div>
+</div>
+<p class="fine">Based on about 6 litres a minute, a figure from UK water guidance. The demo runs twenty times faster than real life. Cairo tap measurements will replace this number.</p>
+</div></section>
+
+<style>
+.doors{background:var(--paper)}
+.door{display:grid;grid-template-columns:minmax(0,220px) minmax(0,1fr) minmax(0,1fr);gap:clamp(16px,3vw,40px);padding-block:28px;border-top:2px solid var(--navy);align-items:start}
+.door:last-child{border-bottom:2px solid var(--navy)}
+.door h3{font-size:clamp(1.4rem,2.6vw,2rem);font-weight:800}
+.door .who{font-weight:700}.door .who small{display:block;font-weight:400;color:var(--muted);font-size:15px;margin-top:4px}
+.doorlist{margin-top:36px}
+@media (max-width:760px){.door{grid-template-columns:1fr;gap:8px}}
+</style>
+<section class="band doors"><div class="wrap">
+<h2>Three doors into every home</h2>
+<p class="lede">We never knock on a family’s door. We use the three that already open into it.</p>
+<div class="doorlist">
+<div class="door"><h3>At school</h3><p class="who">Children become the water guard of the house.<small>Morning radio bulletin, the Bottle Wall at the gate, a class league.</small></p><p>A tap sticker and a drop card go home in the school bag, so parents meet the campaign on their own tap every day.</p></div>
+<div class="door"><h3>At the building door</h3><p class="who">The bawab becomes the water chief.<small>A five-minute visit, backed by the building owner.</small></p><p>He is handed a blue bucket kit and a plate with his name. The bucket at the entrance tells every resident this building saves water.</p></div>
+<div class="door"><h3>On the feed</h3><p class="who">Youth, 15 to 24, film it.<small>TikTok, Reels and student unions.</small></p><p>Every Friday a young neighbour films the water chief washing a car with one bucket, then dares the building next door.</p></div>
+</div></div></section>
+
+<style>
+.friday{background:var(--navy);color:#fff}
+.friday .grid{display:grid;grid-template-columns:minmax(0,240px) minmax(0,1fr);gap:clamp(24px,5vw,72px);align-items:center}
+.friday svg{max-width:100%;height:auto}.friday .lede{color:#DCEBF2}
+.tags{display:flex;gap:14px;flex-wrap:wrap;margin-top:28px}
+.tagcard{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.2);border-radius:18px;padding:16px 20px;min-width:230px}
+.tagcard b{display:block;font:800 1.7rem/1.5 var(--display)}.tagcard span{display:block;color:var(--pale);font-weight:600}
+.copy{margin-top:10px;font:600 14px/1 var(--body);background:transparent;color:#fff;border:1.5px solid rgba(255,255,255,.5);border-radius:999px;padding:8px 14px;cursor:pointer}.copy:hover{border-color:#fff}
+.steps3{display:grid;gap:10px;margin-top:22px;padding:0;list-style:none;counter-reset:s}
+.steps3 li{counter-increment:s;display:grid;grid-template-columns:36px 1fr;gap:12px;align-items:start}
+.steps3 li::before{content:counter(s);width:36px;height:36px;border-radius:50%;background:var(--water);color:var(--deep);font-weight:800;display:grid;place-items:center}
+@media (max-width:760px){.friday .grid{grid-template-columns:1fr}.friday .phone{max-width:180px}}
+</style>
+<section class="band friday"><div class="wrap grid">
+<div class="phone"><svg aria-label="Phone showing a one-bucket challenge video" viewBox="0 0 240 460" width="240" height="460"><rect x="4" y="4" width="232" height="452" rx="34" fill="#0B3954" stroke="#A9E1FA" stroke-width="6"/><rect x="18" y="20" width="204" height="420" rx="22" fill="#62C7F2"/><rect x="18" y="330" width="204" height="110" fill="#1C8FD6"/><path d="M18 330 H222 V418 A22 22 0 0 1 200 440 H40 A22 22 0 0 1 18 418Z" fill="#1C8FD6"/><g transform="translate(52 110) scale(0.6)"><path d="M30 78 A85 78 0 0 1 200 78" fill="none" stroke="#0B3954" stroke-width="10" stroke-linecap="round"/><path d="M18 78 H212 L190 238 Q189 246 181 246 H49 Q41 246 40 238Z" fill="#fff"/><rect x="10" y="66" width="210" height="24" rx="12" fill="#0B3954"/><g transform="translate(62 108) scale(0.29) translate(-15 -70)"><path d="M154 210 A46 46 0 0 0 246 210" fill="none" stroke="#0B3954" stroke-width="26" stroke-linecap="round"/><path d="M112 210 A88 88 0 0 0 288 210" fill="none" stroke="#1C8FD6" stroke-width="26" stroke-linecap="round"/><path d="M70 210 A130 130 0 0 0 330 210" fill="none" stroke="#62C7F2" stroke-width="26" stroke-linecap="round"/><path d="M28 210 A172 172 0 0 0 372 210" fill="none" stroke="#6DBE45" stroke-width="26" stroke-linecap="round"/><path d="M200 69.3 C221.1 102.3 234 122.7 234 138 A34 34 0 1 1 166 138 C166 122.7 178.9 102.3 200 69.3Z" fill="#1C8FD6"/></g></g><text x="120" y="378" text-anchor="middle" font-family="Alexandria,Tahoma,sans-serif" font-weight="800" font-size="26" fill="#fff" lang="ar">تحدي الجردل</text><text x="120" y="412" text-anchor="middle" font-family="Alexandria,Tahoma,sans-serif" font-weight="700" font-size="20" fill="#A9E1FA" lang="ar">الجمعة</text><circle cx="188" cy="62" r="18" fill="#0B3954" fill-opacity="0.85"/><path d="M182 52 L198 62 L182 72Z" fill="#fff"/></svg></div>
+<div>
+<h2>The Friday one-bucket challenge</h2>
+<p class="lede">Friday is car-wash day. The challenge has one rule: one bucket, one car.</p>
+<ol class="steps3">
+<li><span>The water chief fills one blue bucket. That is all the water the car gets.</span></li>
+<li><span>A young neighbour films the whole wash and cuts it to under a minute.</span></li>
+<li><span>They post it, name the street and the chief, and tag the next building.</span></li>
+</ol>
+<div class="tags">
+<div class="tagcard"><b lang="ar" dir="rtl">#تحدي_الجردل</b><span>#OneBucketFriday</span><button class="copy" type="button" data-copy="#تحدي_الجردل #OneBucketFriday" id="copy-challenge">Copy the challenge tag</button></div>
+<div class="tagcard"><b lang="ar" dir="rtl">#نقطة_فارقة</b><span>#NoqtaFarea</span><button class="copy" type="button" data-copy="#نقطة_فارقة #NoqtaFarea" id="copy-campaign">Copy the campaign tag</button></div>
+</div>
+</div></div></section>
+
+<style>
+.chief .grid{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:clamp(24px,5vw,72px);align-items:center}
+.chief svg{max-width:100%;height:auto;display:block}
+.trio{display:grid;gap:18px;margin-top:26px}
+.trio h3{font-size:1.15rem;font-weight:800;color:var(--blue)}.trio p{margin-top:2px}
+@media (max-width:760px){.chief .grid{grid-template-columns:1fr}}
+</style>
+<section class="band chief"><div class="wrap grid">
+<div><svg aria-label="Entrance plate reading water chief, this building saves water, in Arabic, with a line for his name" viewBox="0 0 560 240" width="560" height="240"><rect x="4" y="4" width="552" height="232" rx="26" fill="#0B3954" stroke="#62C7F2" stroke-width="8"/><circle cx="34" cy="34" r="8" fill="#A9E1FA"/><path d="M30 34 H38" stroke="#0B3954" stroke-width="2.5"/><circle cx="526" cy="34" r="8" fill="#A9E1FA"/><path d="M522 34 H530" stroke="#0B3954" stroke-width="2.5"/><circle cx="34" cy="206" r="8" fill="#A9E1FA"/><path d="M30 206 H38" stroke="#0B3954" stroke-width="2.5"/><circle cx="526" cy="206" r="8" fill="#A9E1FA"/><path d="M522 206 H530" stroke="#0B3954" stroke-width="2.5"/><g transform="translate(44 74) scale(0.3) translate(-15 -70)"><path d="M154 210 A46 46 0 0 0 246 210" fill="none" stroke="#FFFFFF" stroke-width="26" stroke-linecap="round"/><path d="M112 210 A88 88 0 0 0 288 210" fill="none" stroke="#A9E1FA" stroke-width="26" stroke-linecap="round"/><path d="M70 210 A130 130 0 0 0 330 210" fill="none" stroke="#62C7F2" stroke-width="26" stroke-linecap="round"/><path d="M28 210 A172 172 0 0 0 372 210" fill="none" stroke="#A3DB6F" stroke-width="26" stroke-linecap="round"/><path d="M200 69.3 C221.1 102.3 234 122.7 234 138 A34 34 0 1 1 166 138 C166 122.7 178.9 102.3 200 69.3Z" fill="#FFFFFF"/></g><text x="516" y="110" text-anchor="end" font-family="Alexandria,Tahoma,sans-serif" font-weight="800" font-size="56" fill="#fff" lang="ar">ريّس الميّة</text><text x="516" y="160" text-anchor="end" font-family="Alexandria,Tahoma,sans-serif" font-weight="700" font-size="27" fill="#A9E1FA" lang="ar">العمارة دي بتوفّر ميّة</text><rect x="236" y="190" width="280" height="5" rx="2.5" fill="#fff" fill-opacity="0.45"/></svg></div>
+<div>
+<h2>The water chief speaks for the campaign on his street</h2>
+<div class="trio">
+<div><h3>He is handed</h3><p>A numbered blue bucket kit, signed over to him with the owner watching, and a plate with his name at the entrance.</p></div>
+<div><h3>He looks after</h3><p>The bucket, every leak and overflowing tank in the building, and the weekly meter reading.</p></div>
+<div><h3>He has the power to</h3><p>Report a leak straight to the owner, enter the building in the street league and host the Friday challenge.</p></div>
+</div></div></div></section>
+</div>
+
+<!-- ================= REWARDS ================= -->
+<div class="view" id="view-kids-rewards">
+<style>
+.phead{background:var(--navy);color:#fff;padding-block:clamp(40px,6vw,72px)}
+.phead h1{font-size:clamp(2.4rem,7vw,5rem);font-weight:800;letter-spacing:-.035em;max-width:14ch}.phead p{max-width:58ch;margin-top:18px;color:#E3F1F7;font-size:1.15rem}
+.card{background:var(--paper);border-radius:24px;padding:clamp(20px,3vw,36px);border:2px solid var(--navy)}
+.try{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:clamp(20px,4vw,48px);align-items:center}
+.count b{font:800 clamp(4rem,11vw,7.5rem)/.95 var(--display);letter-spacing:-.04em;font-variant-numeric:tabular-nums}.count span{display:block;font-weight:700}
+.label{display:inline-block;font-size:13px;font-weight:700;background:var(--pale);color:var(--deep);border-radius:999px;padding:4px 12px;margin-bottom:12px}
+.bar{height:14px;border-radius:999px;background:#D5E8F1;overflow:hidden;margin-top:18px}.bar i{display:block;height:100%;width:0;background:var(--blue);border-radius:999px;transition:width 300ms ease}
+#next{margin-top:10px;font-weight:600}
+.earn{display:grid;gap:10px}
+.earn button{font:600 16px/1.3 var(--body);text-align:left;background:var(--foam);border:2px solid var(--navy);color:var(--navy);border-radius:16px;padding:14px 18px;cursor:pointer;display:flex;justify-content:space-between;gap:12px;align-items:center}
+.earn button:hover{background:var(--pale)}.earn button b{font-weight:800;color:var(--blue);white-space:nowrap}
+.reset{background:none;border:0;color:var(--muted);font:600 14px var(--body);text-decoration:underline;cursor:pointer;margin-top:14px;padding:6px 0}
+.medals{list-style:none;padding:0;margin:36px 0 0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px}
+.medal{display:grid;gap:2px;justify-items:start;opacity:.38;filter:grayscale(.7);transition:opacity 300ms,filter 300ms}
+.medal.on{opacity:1;filter:none}.medal svg{height:150px;width:auto;max-width:100%}
+.medal strong{font:800 1.25rem/1.2 var(--display)}.medal span{font-weight:700;color:var(--blue);font-size:1.2rem}.medal small{font-weight:700;font-size:14px}.medal em{font-style:normal;font-size:15px;color:var(--muted)}
+.two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px;margin-top:36px}
+.league{display:grid;gap:12px;margin-top:18px}.league div{display:grid;grid-template-columns:54px 1fr 70px;gap:12px;align-items:center;font-weight:700;font-variant-numeric:tabular-nums}
+.league i{display:block;height:18px;border-radius:999px;background:var(--water)}.league div:first-child i{background:var(--green)}
+.kitrow{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px;margin-top:28px;align-items:end}
+.kitrow figure{margin:0}.kitrow svg{max-width:100%;height:auto;display:block}.kitrow figcaption{margin-top:10px;font-size:15px}.kitrow figcaption b{display:block;font-size:1.05rem}
+@media (max-width:760px){.try,.two{grid-template-columns:1fr}.medals{grid-template-columns:repeat(2,minmax(0,1fr))}.kitrow{grid-template-columns:1fr}}
+</style>
+<section class="phead"><div class="wrap">
+<h1>Saving water earns a rank</h1>
+<p>Nobody gets told off for wasting water. Children collect drops, drops become ranks, and every rank comes with something the whole school can see.</p>
+</div></section>
+<section class="band"><div class="wrap">
+<div class="card try">
+<div class="count"><span class="label">Example card. Tap the buttons to try it.</span><b id="drops">9</b><span>drops collected</span>
+<div class="bar" aria-hidden="true"><i id="bar"></i></div><p id="next" aria-live="polite"></p></div>
+<div>
+<div class="earn">
+<button type="button" id="earn-tap" data-add="1">Kept the tap closed while brushing today <b>+1 drop</b></button>
+<button type="button" id="earn-leak" data-add="5" data-leak="1">Found a leak and reported it <b>+5 drops</b></button>
+<button type="button" id="earn-teach" data-add="3">Taught someone at home the rule <b>+3 drops</b></button>
+</div>
+<button type="button" class="reset" id="reset-drops">Start the card again</button>
+</div>
+</div>
+<ul class="medals" id="medals"><li class="medal" data-rank="1"><svg aria-label="Rank 1 medal" viewBox="0 0 160 202" width="160" height="202"><g transform="scale(0.8)"><path d="M58 150 L28 246 L62 228 L84 250 L104 168Z" fill="#A9E1FA" fill-opacity="0.75"/><path d="M142 150 L172 246 L138 228 L116 250 L96 168Z" fill="#A9E1FA" fill-opacity="0.75"/><circle cx="100" cy="96" r="92" fill="#A9E1FA"/><circle cx="100" cy="96" r="76" fill="#0B3954"/><circle cx="100" cy="96" r="84" fill="none" stroke="#0B3954" stroke-opacity="0.35" stroke-width="3"/><path d="M100 43.5 C114.9 66.8 124 81.2 124 92 A24 24 0 1 1 76 92 C76 81.2 85.1 66.8 100 43.5Z" fill="#fff"/><circle cx="100" cy="152" r="5" fill="#fff"/></g></svg><strong>Drop</strong><span lang="ar" dir="rtl">نقطة</span><small>7 drops</small><em>The Noqta badge sticker</em></li><li class="medal" data-rank="2"><svg aria-label="Rank 2 medal" viewBox="0 0 160 202" width="160" height="202"><g transform="scale(0.8)"><path d="M58 150 L28 246 L62 228 L84 250 L104 168Z" fill="#62C7F2" fill-opacity="0.75"/><path d="M142 150 L172 246 L138 228 L116 250 L96 168Z" fill="#62C7F2" fill-opacity="0.75"/><circle cx="100" cy="96" r="92" fill="#62C7F2"/><circle cx="100" cy="96" r="76" fill="#0B3954"/><circle cx="100" cy="96" r="84" fill="none" stroke="#0B3954" stroke-opacity="0.35" stroke-width="3"/><path d="M56 70 C66 54 78 54 88 70 S110 86 122 70 S134 54 144 70" fill="none" stroke="#fff" stroke-width="9" stroke-linecap="round"/><path d="M56 96 C66 80 78 80 88 96 S110 112 122 96 S134 80 144 96" fill="none" stroke="#fff" stroke-width="9" stroke-linecap="round"/><circle cx="91" cy="152" r="5" fill="#fff"/><circle cx="109" cy="152" r="5" fill="#fff"/></g></svg><strong>Wave</strong><span lang="ar" dir="rtl">موجة</span><small>30 drops</small><em>Your name on the Bottle Wall</em></li><li class="medal" data-rank="3"><svg aria-label="Rank 3 medal" viewBox="0 0 160 202" width="160" height="202"><g transform="scale(0.8)"><path d="M58 150 L28 246 L62 228 L84 250 L104 168Z" fill="#1C8FD6" fill-opacity="0.75"/><path d="M142 150 L172 246 L138 228 L116 250 L96 168Z" fill="#1C8FD6" fill-opacity="0.75"/><circle cx="100" cy="96" r="92" fill="#1C8FD6"/><circle cx="100" cy="96" r="76" fill="#0B3954"/><circle cx="100" cy="96" r="84" fill="none" stroke="#0B3954" stroke-opacity="0.35" stroke-width="3"/><path d="M52 62 C62 48 74 48 84 62 S106 76 116 62 S138 48 148 62" fill="none" stroke="#fff" stroke-width="8" stroke-linecap="round"/><path d="M52 88 C62 74 74 74 84 88 S106 102 116 88 S138 74 148 88" fill="none" stroke="#fff" stroke-width="8" stroke-linecap="round"/><path d="M52 114 C62 100 74 100 84 114 S106 128 116 114 S138 100 148 114" fill="none" stroke="#fff" stroke-width="8" stroke-linecap="round"/><circle cx="82" cy="152" r="5" fill="#fff"/><circle cx="100" cy="152" r="5" fill="#fff"/><circle cx="118" cy="152" r="5" fill="#fff"/></g></svg><strong>River</strong><span lang="ar" dir="rtl">نهر</span><small>60 drops</small><em>You read the water bulletin on the school radio</em></li><li class="medal" data-rank="4"><svg aria-label="Rank 4 medal" viewBox="0 0 160 202" width="160" height="202"><g transform="scale(0.8)"><path d="M58 150 L28 246 L62 228 L84 250 L104 168Z" fill="#A3DB6F" fill-opacity="0.75"/><path d="M142 150 L172 246 L138 228 L116 250 L96 168Z" fill="#A3DB6F" fill-opacity="0.75"/><circle cx="100" cy="96" r="92" fill="#A3DB6F"/><circle cx="100" cy="96" r="76" fill="#0B3954"/><circle cx="100" cy="96" r="84" fill="none" stroke="#0B3954" stroke-opacity="0.35" stroke-width="3"/><path d="M100 40 L140 54 V88 C140 114 120 130 100 138 C80 130 60 114 60 88 V54Z" fill="none" stroke="#fff" stroke-width="7" stroke-linejoin="round"/><g transform="translate(70.4 60) scale(0.16) translate(-15 -70)"><path d="M154 210 A46 46 0 0 0 246 210" fill="none" stroke="#FFFFFF" stroke-width="26" stroke-linecap="round"/><path d="M112 210 A88 88 0 0 0 288 210" fill="none" stroke="#A9E1FA" stroke-width="26" stroke-linecap="round"/><path d="M70 210 A130 130 0 0 0 330 210" fill="none" stroke="#62C7F2" stroke-width="26" stroke-linecap="round"/><path d="M28 210 A172 172 0 0 0 372 210" fill="none" stroke="#A3DB6F" stroke-width="26" stroke-linecap="round"/><path d="M200 69.3 C221.1 102.3 234 122.7 234 138 A34 34 0 1 1 166 138 C166 122.7 178.9 102.3 200 69.3Z" fill="#FFFFFF"/></g><circle cx="73" cy="156" r="5" fill="#fff"/><circle cx="91" cy="156" r="5" fill="#fff"/><circle cx="109" cy="156" r="5" fill="#fff"/><circle cx="127" cy="156" r="5" fill="#fff"/></g></svg><strong>Nile Guard</strong><span lang="ar" dir="rtl">حارس النيل</span><small>100 drops and one leak solved</small><em>A certificate from the head teacher</em></li></ul>
+<div class="two">
+<div class="card"><h3 style="font-size:1.5rem">The class league</h3><p style="margin-top:8px">Every child’s drops count for their class. The top class each month keeps the cup and is named at the morning assembly.</p>
+<span class="label" style="margin-top:18px">Sample classes</span>
+<div class="league"><div><span>3/A</span><i style="width:100%"></i><span>212</span></div><div><span>3/B</span><i style="width:88%"></i><span>187</span></div><div><span>2/C</span><i style="width:66%"></i><span>140</span></div></div></div>
+<div class="card"><h3 style="font-size:1.5rem">Why the prizes are not money</h3><p style="margin-top:8px">A badge, a name on the wall, the microphone on the school radio. These cost almost nothing, and a child can show every one of them to their friends. That is what makes a habit last past the first week.</p></div>
+</div>
+<h2 style="margin-top:56px;font-size:clamp(1.6rem,3.4vw,2.4rem);font-weight:800">What goes home in the school bag</h2>
+<div class="kitrow">
+<figure><svg aria-label="Round tap sticker with no words: a tap, an arrow turning it off, a smiling water drop and a green tick" viewBox="0 0 260 260" width="260" height="260"><defs><clipPath id="c1"><circle cx="130" cy="130" r="116"/></clipPath></defs><circle cx="130" cy="130" r="128" fill="#fff"/><circle cx="130" cy="130" r="116" fill="#A9E1FA"/><g clip-path="url(#c1)"><path d="M0 214 C36 200 66 226 130 214 S224 200 260 214 V260 H0Z" fill="#62C7F2"/><path d="M0 82 H128 A40 40 0 0 1 168 122 V134 H136 V122 A8 8 0 0 0 128 114 H0Z" fill="#0B3954"/><rect x="130" y="132" width="44" height="12" rx="6" fill="#0B3954"/><rect x="80" y="62" width="18" height="24" fill="#0B3954"/><rect x="52" y="46" width="74" height="20" rx="10" fill="#0B3954"/></g><path d="M44 40 A52 34 0 0 1 132 36" fill="none" stroke="#1C8FD6" stroke-width="9" stroke-linecap="round"/><path d="M122 20 L150 38 L120 52Z" fill="#1C8FD6" stroke="#1C8FD6" stroke-width="4" stroke-linejoin="round"/><path d="M80 131.4 C99.8 162.4 112 181.6 112 196 A32 32 0 1 1 48 196 C48 181.6 60.2 162.4 80 131.4Z" fill="#1C8FD6"/><ellipse cx="68.5" cy="195.4" rx="3.5" ry="4.8" fill="#0B3954"/><ellipse cx="91.5" cy="195.4" rx="3.5" ry="4.8" fill="#0B3954"/><circle cx="69.8" cy="193.4" r="1.3" fill="#fff"/><circle cx="92.8" cy="193.4" r="1.3" fill="#fff"/><path d="M70.4 205.6 C75.2 212.6 84.8 212.6 89.6 205.6" fill="none" stroke="#0B3954" stroke-width="2.9" stroke-linecap="round"/><path d="M60.2 178.4 C64.0 168.8 67.8 163.4 71.0 158.9" fill="none" stroke="#fff" stroke-opacity="0.75" stroke-width="2.9" stroke-linecap="round"/><circle cx="152" cy="180" r="31" fill="#fff"/><circle cx="152" cy="180" r="25" fill="#6DBE45"/><path d="M139 181 L148 191 L166 170" fill="none" stroke="#fff" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/></svg><figcaption><b>Tap sticker</b>No words, so any child can read it: turn the tap off and Noqta stays.</figcaption></figure>
+<figure><svg aria-label="Leak-detective card: Noqta under a magnifying glass, with two cases ticked as solved" viewBox="0 0 420 260" width="420" height="260"><rect x="3" y="3" width="414" height="254" rx="22" fill="#fff"/><path d="M3 25 A22 22 0 0 1 25 3 H395 A22 22 0 0 1 417 25 V72 H3Z" fill="#0B3954"/><text x="400" y="50" text-anchor="end" font-family="Alexandria,Tahoma,sans-serif" font-weight="800" font-size="30" fill="#fff" lang="ar">المفتش نقطة</text><path d="M100 91.2 C124.8 130.0 140 154.0 140 172 A40 40 0 1 1 60 172 C60 154.0 75.2 130.0 100 91.2Z" fill="#1C8FD6"/><ellipse cx="85.6" cy="171.2" rx="4.4" ry="6.0" fill="#0B3954"/><ellipse cx="114.4" cy="171.2" rx="4.4" ry="6.0" fill="#0B3954"/><circle cx="87.2" cy="168.8" r="1.6" fill="#fff"/><circle cx="116.0" cy="168.8" r="1.6" fill="#fff"/><path d="M88.0 184.0 C94.0 192.8 106.0 192.8 112.0 184.0" fill="none" stroke="#0B3954" stroke-width="3.6" stroke-linecap="round"/><path d="M75.2 150.0 C80.0 138.0 84.8 131.2 88.8 125.6" fill="none" stroke="#fff" stroke-opacity="0.75" stroke-width="3.6" stroke-linecap="round"/><circle cx="100" cy="158" r="66" fill="none" stroke="#0B3954" stroke-width="12"/><path d="M146 206 L182 240" stroke="#0B3954" stroke-width="16" stroke-linecap="round"/><rect x="232" y="97" width="30" height="30" rx="7" fill="none" stroke="#0B3954" stroke-width="4"/><rect x="278" y="107" width="112" height="10" rx="5" fill="#0B3954" fill-opacity="0.8"/><path d="M238 112 L245 120 L258 103" fill="none" stroke="#6DBE45" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/><rect x="232" y="141" width="30" height="30" rx="7" fill="none" stroke="#0B3954" stroke-width="4"/><rect x="278" y="151" width="92" height="10" rx="5" fill="#0B3954" fill-opacity="0.8"/><path d="M238 156 L245 164 L258 147" fill="none" stroke="#6DBE45" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/><rect x="232" y="185" width="30" height="30" rx="7" fill="none" stroke="#0B3954" stroke-width="4"/><rect x="278" y="195" width="112" height="10" rx="5" fill="#0B3954" fill-opacity="0.3"/></svg><figcaption><b>Leak-detective card</b>Find a dripping tap, report it, tick the case as solved.</figcaption></figure>
+<figure><svg aria-label="Drop card: a stamp card with fourteen spaces, nine filled with drops" viewBox="0 0 420 260" width="420" height="260"><rect x="3" y="3" width="414" height="254" rx="22" fill="#fff"/><path d="M3 25 A22 22 0 0 1 25 3 H395 A22 22 0 0 1 417 25 V72 H3Z" fill="#62C7F2"/><g transform="translate(24 12) scale(0.15) translate(-15 -70)"><path d="M154 210 A46 46 0 0 0 246 210" fill="none" stroke="#0B3954" stroke-width="26" stroke-linecap="round"/><path d="M112 210 A88 88 0 0 0 288 210" fill="none" stroke="#1C8FD6" stroke-width="26" stroke-linecap="round"/><path d="M70 210 A130 130 0 0 0 330 210" fill="none" stroke="#62C7F2" stroke-width="26" stroke-linecap="round"/><path d="M28 210 A172 172 0 0 0 372 210" fill="none" stroke="#6DBE45" stroke-width="26" stroke-linecap="round"/><path d="M200 69.3 C221.1 102.3 234 122.7 234 138 A34 34 0 1 1 166 138 C166 122.7 178.9 102.3 200 69.3Z" fill="#1C8FD6"/></g><text x="400" y="50" text-anchor="end" font-family="Alexandria,Tahoma,sans-serif" font-weight="800" font-size="30" fill="#0B3954" lang="ar">كارت النقط</text><circle cx="46" cy="118" r="22" fill="#A9E1FA"/><path d="M46 101.8 C52.2 111.5 56 117.5 56 122 A10 10 0 1 1 36 122 C36 117.5 39.8 111.5 46 101.8Z" fill="#1C8FD6"/><circle cx="101" cy="118" r="22" fill="#A9E1FA"/><path d="M101 101.8 C107.2 111.5 111 117.5 111 122 A10 10 0 1 1 91 122 C91 117.5 94.8 111.5 101 101.8Z" fill="#1C8FD6"/><circle cx="156" cy="118" r="22" fill="#A9E1FA"/><path d="M156 101.8 C162.2 111.5 166 117.5 166 122 A10 10 0 1 1 146 122 C146 117.5 149.8 111.5 156 101.8Z" fill="#1C8FD6"/><circle cx="211" cy="118" r="22" fill="#A9E1FA"/><path d="M211 101.8 C217.2 111.5 221 117.5 221 122 A10 10 0 1 1 201 122 C201 117.5 204.8 111.5 211 101.8Z" fill="#1C8FD6"/><circle cx="266" cy="118" r="22" fill="#A9E1FA"/><path d="M266 101.8 C272.2 111.5 276 117.5 276 122 A10 10 0 1 1 256 122 C256 117.5 259.8 111.5 266 101.8Z" fill="#1C8FD6"/><circle cx="321" cy="118" r="22" fill="#A9E1FA"/><path d="M321 101.8 C327.2 111.5 331 117.5 331 122 A10 10 0 1 1 311 122 C311 117.5 314.8 111.5 321 101.8Z" fill="#1C8FD6"/><circle cx="376" cy="118" r="22" fill="#A9E1FA"/><path d="M376 101.8 C382.2 111.5 386 117.5 386 122 A10 10 0 1 1 366 122 C366 117.5 369.8 111.5 376 101.8Z" fill="#1C8FD6"/><circle cx="46" cy="180" r="22" fill="#A9E1FA"/><path d="M46 163.8 C52.2 173.5 56 179.5 56 184 A10 10 0 1 1 36 184 C36 179.5 39.8 173.5 46 163.8Z" fill="#1C8FD6"/><circle cx="101" cy="180" r="22" fill="#A9E1FA"/><path d="M101 163.8 C107.2 173.5 111 179.5 111 184 A10 10 0 1 1 91 184 C91 179.5 94.8 173.5 101 163.8Z" fill="#1C8FD6"/><circle cx="156" cy="180" r="21" fill="none" stroke="#0B3954" stroke-opacity="0.3" stroke-width="3" stroke-dasharray="5 6"/><circle cx="211" cy="180" r="21" fill="none" stroke="#0B3954" stroke-opacity="0.3" stroke-width="3" stroke-dasharray="5 6"/><circle cx="266" cy="180" r="21" fill="none" stroke="#0B3954" stroke-opacity="0.3" stroke-width="3" stroke-dasharray="5 6"/><circle cx="321" cy="180" r="21" fill="none" stroke="#0B3954" stroke-opacity="0.3" stroke-width="3" stroke-dasharray="5 6"/><circle cx="376" cy="180" r="21" fill="none" stroke="#0B3954" stroke-opacity="0.3" stroke-width="3" stroke-dasharray="5 6"/><rect x="28" y="226" width="200" height="6" rx="3" fill="#0B3954" fill-opacity="0.25"/></svg><figcaption><b>Drop card</b>One drop for every day the tap stays closed while brushing.</figcaption></figure>
+</div>
+</div></section>
+</div>
+
+<!-- ================= GAMES AND LEARNING ================= -->
+<div class="view" id="view-games-and-learning">
+<style>
+.soon{display:inline-block;font:800 13px/1 var(--body);background:var(--green);color:var(--deep);padding:7px 12px;border-radius:999px}
+.soonlist{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;margin-top:24px}
+.soonlist article{border:2px dashed var(--muted);border-radius:22px;padding:24px;display:grid;gap:10px;align-content:start;background:var(--paper)}
+.soonlist h3{font-size:1.35rem;font-weight:800}.soonlist p{color:var(--muted)}
+.group{margin-top:56px}.group:first-child{margin-top:0}.group h2{max-width:none}
+@media (max-width:760px){.soonlist{grid-template-columns:1fr}}
+</style>
+<section class="phead"><div class="wrap">
+<span class="soon">Coming soon</span>
+<h1 style="margin-top:16px">Games and lessons are on the way</h1>
+<p>The first four weeks happen at school, at the building door and on the feed. This is where the campaign goes next. Nothing on this page works yet.</p>
+</div></section>
+<section class="band"><div class="wrap">
+<div class="group"><h2>Kids games</h2><p class="lede">Short games that turn the rules into reflexes.</p>
+<div class="soonlist">
+<article><span class="soon">Coming soon</span><h3>Leak Hunt</h3><p>Inspector Noqta searches a Cairo flat for dripping taps before the roof tank runs dry.</p></article>
+<article><span class="soon">Coming soon</span><h3>One Bucket</h3><p>Wash the whole car before the bucket is empty. Every splash you waste costs you shine.</p></article>
+<article><span class="soon">Coming soon</span><h3>Fill the Wall</h3><p>A class plays together, and every closed tap adds a bottle to the school’s Bottle Wall.</p></article>
+</div></div>
+<div class="group"><h2>Kids education</h2><p class="lede">Lessons a teacher can run in one period.</p>
+<div class="soonlist">
+<article><span class="soon">Coming soon</span><h3>Where our water comes from</h3><p>The Nile’s journey to a Cairo tap, told by a single drop.</p></article>
+<article><span class="soon">Coming soon</span><h3>Read the water bill</h3><p>Find the number that matters on the family bill, and watch it move.</p></article>
+<article><span class="soon">Coming soon</span><h3>Fix a dripping tap</h3><p>A step-by-step lesson to do at home with a grown-up.</p></article>
+</div></div>
+</div></section>
+</div>
+</main>
+
+<style>
+footer{background:var(--deep);color:#DCEBF2;padding-block:40px;font-size:15px}
+footer .wrap{display:flex;gap:24px;justify-content:space-between;flex-wrap:wrap;align-items:center}footer p{max-width:60ch}
+</style>
+<footer><div class="wrap">
+<div style="display:flex;gap:14px;align-items:center"><svg role="img" aria-label="Noqta Fare’a mark: a drop above four rings" viewBox="0 0 64 56" width="64" height="56"><g transform="translate(0 0) scale(0.17297297297297298) translate(-15 -70)"><path d="M154 210 A46 46 0 0 0 246 210" fill="none" stroke="#FFFFFF" stroke-width="26" stroke-linecap="round"/><path d="M112 210 A88 88 0 0 0 288 210" fill="none" stroke="#A9E1FA" stroke-width="26" stroke-linecap="round"/><path d="M70 210 A130 130 0 0 0 330 210" fill="none" stroke="#62C7F2" stroke-width="26" stroke-linecap="round"/><path d="M28 210 A172 172 0 0 0 372 210" fill="none" stroke="#A3DB6F" stroke-width="26" stroke-linecap="round"/><path d="M200 69.3 C221.1 102.3 234 122.7 234 138 A34 34 0 1 1 166 138 C166 122.7 178.9 102.3 200 69.3Z" fill="#FFFFFF"/></g></svg><div><b style="font:800 1.2rem var(--display);color:#fff">Noqta Fare’a</b><br>A Little Less. A Lot More.</div></div>
+<p>A student campaign prototype for Greater Cairo. This site collects nothing and nothing here is live yet.</p>
+</div></footer>
+
+<script>
+(function(){
+  // ---- views
+  var views=['home','kids-rewards','games-and-learning'];
+  function show(){
+    var h=(location.hash||'#home').slice(1), v=views.indexOf(h)>-1?h:'home';
+    views.forEach(function(n){document.getElementById('view-'+n).hidden=(n!==v);});
+    document.querySelectorAll('[data-nav]').forEach(function(a){if(a.dataset.nav===v)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current');});
+    if(views.indexOf(h)>-1) window.scrollTo(0,0);
+    else if(h){var el=document.getElementById(h); if(el) el.scrollIntoView();}
+  }
+  window.addEventListener('hashchange',show); show();
+
+  // ---- eight bottles
+  var BP='M38 20 H58 V40 C58 54 84 60 84 86 V220 C84 231 76 240 64 240 H32 C20 240 12 231 12 220 V86 C12 60 38 54 38 40 Z', shelf=document.getElementById('shelf'), bh='<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs><clipPath id="bc"><path d="'+BP+'"/></clipPath></defs></svg>';
+  for(var bi=0;bi<8;bi++) bh+='<div class="bottle"><svg viewBox="0 0 96 240" aria-hidden="true"><rect x="34" y="0" width="28" height="20" rx="5" fill="#0B3954"/><path d="'+BP+'" fill="#DDEFF7"/><g clip-path="url(#bc)"><rect class="fill" x="0" y="20" width="96" height="220" fill="#1C8FD6"/></g><rect x="12" y="140" width="72" height="40" fill="#fff" fill-opacity=".8"/></svg></div>';
+  shelf.innerHTML=bh;
+
+  // ---- tap demo: 120 s of tap at 6 L/min = 12 L = 8 bottles, played 20x faster
+  var fills=[].slice.call(document.querySelectorAll('.bottle .fill')), L=document.getElementById('litres'), S=document.getElementById('secs'),
+      openB=document.getElementById('tap-open'), closeB=document.getElementById('tap-close'), st=document.getElementById('tap-status'), raf=0, t0=0, DUR=6000;
+  function paint(p){ // p: 0..1
+    var litres=12*p; L.textContent=litres.toFixed(litres<10&&p<1?1:0); S.textContent=Math.round(120*p);
+    fills.forEach(function(f,i){var x=Math.max(0,Math.min(1,p*8-i)); f.style.setProperty('--f',x);});
+  }
+  function stop(p,closed){cancelAnimationFrame(raf); raf=0; openB.disabled=false; closeB.disabled=true; openB.textContent='Open the tap again';
+    if(closed){var saved=12*(1-p); st.textContent='You closed the tap at '+Math.round(120*p)+' seconds and kept '+saved.toFixed(1)+' litres. That is the whole campaign: a little less, every day.';}
+    else st.textContent='Twelve litres gone: eight 1.5 litre bottles, from one person on one morning. Open it again and try closing it early.';}
+  function tick(now){var p=Math.min(1,(now-t0)/DUR); paint(p); if(p<1) raf=requestAnimationFrame(tick); else stop(1,false);}
+  openB.addEventListener('click',function(){paint(0); t0=performance.now(); openB.disabled=true; closeB.disabled=false; st.textContent='The tap is running while you brush…'; raf=requestAnimationFrame(tick);});
+  closeB.addEventListener('click',function(){if(!raf)return; var p=Math.min(1,(performance.now()-t0)/DUR); paint(p); stop(p,true);});
+
+  // ---- drop card
+  var KEY='noqta-drop-card', state={drops:9,leaks:0};
+  try{var s=JSON.parse(localStorage.getItem(KEY)); if(s&&typeof s.drops==='number') state=s;}catch(e){}
+  var ranks=[{n:'Drop',need:7},{n:'Wave',need:30},{n:'River',need:60},{n:'Nile Guard',need:100,leak:true}];
+  function earned(r){return state.drops>=r.need && (!r.leak||state.leaks>0);}
+  function render(){
+    document.getElementById('drops').textContent=state.drops;
+    var nextR=null, prev=0;
+    ranks.forEach(function(r,i){var on=earned(r); document.querySelector('.medal[data-rank="'+(i+1)+'"]').classList.toggle('on',on); if(!on&&!nextR) nextR=r; if(on) prev=r.need;});
+    var bar=document.getElementById('bar'), nx=document.getElementById('next');
+    if(!nextR){bar.style.width='100%'; nx.textContent='Nile Guard reached. Every rank is earned.';}
+    else{var span=nextR.need-prev, done=Math.max(0,Math.min(span,state.drops-prev)); bar.style.width=(100*done/span)+'%';
+      var left=nextR.need-state.drops;
+      nx.textContent = left>0 ? (left+' more '+(left===1?'drop':'drops')+' to reach '+nextR.n+(nextR.leak&&state.leaks===0?', plus one leak solved.':'.')) : 'Solve one leak to reach '+nextR.n+'.';}
+    try{localStorage.setItem(KEY,JSON.stringify(state));}catch(e){}
+  }
+  document.querySelectorAll('.earn button').forEach(function(b){b.addEventListener('click',function(){state.drops+=+b.dataset.add; if(b.dataset.leak) state.leaks+=1; render();});});
+  document.getElementById('reset-drops').addEventListener('click',function(){state={drops:0,leaks:0}; render();});
+  render();
+
+  // ---- copy tags
+  document.querySelectorAll('.copy').forEach(function(b){var label=b.textContent; b.addEventListener('click',function(){
+    var done=function(ok){b.textContent=ok?'Copied':'Select and copy the tag above'; setTimeout(function(){b.textContent=label;},1800);};
+    try{navigator.clipboard.writeText(b.dataset.copy).then(function(){done(true);},function(){done(false);});}catch(e){done(false);}
+  });});
+})();
+</script>
+</body>
+</html>
